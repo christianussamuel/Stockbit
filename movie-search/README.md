@@ -27,5 +27,8 @@ The service is created based on [go-kit](https://github.com/go-kit/kit), which m
 easier since this service is intended to be used as microservice. You can access the sourcecode of this service in the folder `Movie`
 
 ### How to run
+Get your own key from [OMDB](https://www.omdbapi.com/apikey.aspx) and set it as `OMDB_API_KEY` in the terminal that runs `Movie`,
+for example `export OMDB_API_KEY=your_key`.
+
 To run both the service, you can simply open 2 terminals and do `go run cmd/main.go` on both folder `Gateway` and `Movie`. 
 By default, the GRPC service will run via port `8081` and API Gateway service will run via port `8080`

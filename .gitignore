@@ -1,0 +1,18 @@
+# Settings and secrets
+.env
+.env.*
+!.env.example
+
+# Go builds and tests
+*.exe
+*.test
+*.out
+
+# Python
+__pycache__/
+
+# Editor and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
